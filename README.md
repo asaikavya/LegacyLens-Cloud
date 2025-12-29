@@ -26,6 +26,3 @@ The application follows a microservice pattern:
 2.  **Service Layer:** Dependency Injection manages database contexts (`AppDbContext`).
 3.  **Data Layer:** Connects to Azure SQL using secure, encrypted TCP connections.
 
-  -e "ConnectionStrings__DefaultConnection=Server=tcp:YOUR_SERVER.database.windows.net,1433;Initial Catalog=LegacyLensDB;User Id=YOUR_USER;Password=YOUR_PASSWORD;Encrypt=True;TrustServerCertificate=True;" \
-  --name legacylens-live \
-  legacylens-api
